@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">registrationapp</string>
+    <string name="register_app">Register App</string>
+    <string name="menu_instruction">Click on 3 dots (Top Right) to see Menu</string>
+    <string name="enter_name">Enter Name</string>
+    <string name="added_format">Added: %1$s</string>
+    <string name="edited_format">Edited: %1$s</string>
+    <string name="deleted_format">Deleted: %1$s</string>
+    <string name="add_toast_format">Add Clicked - %1$s Added</string>
+    <string name="edit_clicked">Edit Clicked</string>
+    <string name="delete_clicked">Delete Clicked - Record Deleted</string>
+    <string name="view_clicked">View Clicked</string>
+    <string name="search_clicked">Search Clicked</string>
+    <string name="menu_add">Add</string>
+    <string name="menu_edit">Edit</string>
+    <string name="menu_delete">Delete</string>
+    <string name="menu_view">View</string>
+    <string name="menu_search">Search</string>
+</resources>
